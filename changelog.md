@@ -1,3 +1,11 @@
+## 9 (2026.9, Cargo 2026.9.0)
+
+- Add optional per-vault YubiKey authentication with primary priority, backup selection and macOS disconnect locking.
+- Pin the authenticated device and slot through all three save requests. Require fresh authentication after locking.
+- Preserve supported KDBX 4.0 and 4.1 versions, verify encrypted candidates and detect external changes before atomic replacement.
+- Add private encrypted backups with per-vault retention and explicit draft disposal consent for one edit or one unlocked tab.
+- Document KeePassium Pro 2.6.177 interoperability with one key attached at a time and recovery precautions.
+
 ## 8
 
 - Support for multiple vaultx

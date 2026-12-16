@@ -1,3 +1,9 @@
+## 10 (2026.10, Cargo 2026.10.0)
+
+- Press Ctrl+V at login or in the main list to choose a configured vault directly.
+- Navigate with arrows, j/k or Home/End. Enter switches vaults and Esc cancels.
+- Switching locks the previous vault and requires authentication for the selected vault.
+
 ## 9 (2026.9, Cargo 2026.9.0)
 
 - Add optional per-vault YubiKey authentication with primary priority, backup selection and macOS disconnect locking.
